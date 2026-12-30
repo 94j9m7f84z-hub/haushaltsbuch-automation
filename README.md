@@ -48,3 +48,7 @@ flowchart TD
 Version 1.0 befindet sich im produktiven Einsatz. Die Wallet-Integration ist auf Euro-Ausgaben beschränkt. Eine allgemeine Duplikatprüfung, transaktionssichere Schreibzugriffe und eine umfassende Behandlung technischer Laufzeitfehler sind nicht implementiert.
 
 Der nächste Entwicklungsschritt ist der Aufbau einer neuen Auswertungslösung zur Ablösung des bisherigen Apple-Numbers-Systems. Weitere technische Verbesserungen betreffen insbesondere die Kennzeichnung der Datenherkunft und eindeutige Vorgangsreferenzen.
+
+## Weiterführende Dokumentation
+
+[Systemdesign](docs/Systemdesign.md) – Vertiefender Einblick in die Systemarchitektur, das logische Datenmodell und die zugrunde liegenden Architekturentscheidungen.
