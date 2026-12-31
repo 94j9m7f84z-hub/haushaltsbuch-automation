@@ -45,7 +45,7 @@ subgraph D[Daten]
     Y[("Buchungsdaten")]
     Z[("Protokolldaten")]
 end
-
+```
 ## Datenmodell
 
 Buchungen und Stammdaten werden getrennt gespeichert und über stabile IDs logisch miteinander verknüpft. Kategorien und ihnen zugeordnete Obergruppen beschreiben den Zweck einer Buchung. Typen geben die Funktion einer Buchung, orientiert an der 50-30-20-Regel, wieder. Die Erfassung von Händlernamen ermöglicht eine automatisierte Zuordnung von Wallet-Transaktionen; neue Händlerzuordnungen können interaktiv ergänzt werden. Mittels des Buchungsplans können wiederkehrende Buchungen zeitgesteuert automatisiert verarbeitet werden. Dabei berücksichtigt die Fälligkeitslogik Monatsintervalle und unterschiedliche Monatslängen. 
