@@ -1,8 +1,8 @@
-# Haushaltsbuch – Automatisierte Finanzdatenerfassung
+# Haushaltsbuch – Automatisierte Finanzdatenerfassung mittels Apple Kurzbefehlen
 
-Das Projekt ersetzt eine bisher manuelle Haushaltsbuchführung durch ein teilautomatisiertes System im Apple-Ökosystem. Ziel ist es, den Erfassungsaufwand zu reduzieren, Finanzdaten unabhängig von spezialisierter Drittanbieter-Finanzsoftware zu verwalten und eine strukturierte Datengrundlage für spätere Auswertungen zu schaffen.
+Das Projekt ermöglicht eine teilautomatisierte Haushaltsbuchführung im Apple-Ökosystem. Es reduziert den Erfassungsaufwand gegenüber einen manuellen Haushaltsbuch, bleibt dabei unabhängig von spezialisierter Drittanbieter-Finanzsoftware und liefert eine strukturierte Datengrundlage für spätere Auswertungen.
 
-Die Lösung kombiniert manuelle Buchungen, zeitgesteuerte wiederkehrende Buchungen und die automatische Verarbeitung von Wallet-Zahlungen in einem zentralen, anwendungsunabhängigen Datenbestand.
+Die Lösung ermöglicht manuelle Buchungen, zeitgesteuerte wiederkehrende Buchungen und die automatische Verarbeitung von Wallet-Zahlungen in einem zentralen, anwendungsunabhängigen Datenbestand.
 
 ## Anforderungen und Designentscheidungen
 
@@ -13,9 +13,9 @@ Die Lösung kombiniert manuelle Buchungen, zeitgesteuerte wiederkehrende Buchung
 
 ## Technische Umsetzung
 
-Das System besteht aus acht modularen Apple-Kurzbefehlen und zwei iPhone-Automationen. Die Komponenten kommunizieren über Wörterbücher und nutzen wiederverwendbare Module zum Lesen, Suchen und Schreiben von CSV-Daten sowie zur Fehlerprotokollierung.
+Das System besteht aus acht modularen Apple-Kurzbefehlen und zwei iPhone-Automationen. Die Komponenten kommunizieren über Wörterbücher und nutzen Module zum Lesen, Durchsuchen und Schreiben von CSV-Daten sowie zur Fehlerprotokollierung.
 
-Die Fälligkeitslogik berücksichtigt Monatsintervalle und unterschiedliche Monatslängen. Wallet-Zahlungen werden regelbasiert anhand von Händlersuchbegriffen klassifiziert; neue Händlerzuordnungen können interaktiv ergänzt werden. Die App Actions erzeugt UUIDs zur eindeutigen Identifikation der Buchungen.
+Die Fälligkeitslogik berücksichtigt Monatsintervalle und unterschiedliche Monatslängen. Wallet-Zahlungen werden regelbasiert anhand von Händlersuchbegriffen klassifiziert; neue Händlerzuordnungen können interaktiv ergänzt werden. Zudem werden UUIDs zur eindeutigen Identifikation der Buchungen erzeugt.
 
 ```mermaid
 flowchart TD
@@ -45,9 +45,7 @@ flowchart TD
 
 ## Entwicklungsstand und Ausblick
 
-Version 1.0 befindet sich im produktiven Einsatz. Die Wallet-Integration ist auf Euro-Ausgaben beschränkt. Eine allgemeine Duplikatprüfung, transaktionssichere Schreibzugriffe und eine umfassende Behandlung technischer Laufzeitfehler sind nicht implementiert.
-
-Der nächste Entwicklungsschritt ist der Aufbau einer neuen Auswertungslösung zur Ablösung des bisherigen Apple-Numbers-Systems. Weitere technische Verbesserungen betreffen insbesondere die Kennzeichnung der Datenherkunft und eindeutige Vorgangsreferenzen.
+Version 1.0 befindet sich im produktiven Einsatz. Die Wallet-Integration ist auf Euro-Ausgaben beschränkt. Der nächste Entwicklungsschritt ist der Aufbau einer neuen Auswertungslösung zur Ablösung des bisherigen Apple-Numbers-Systems. Weitere technische Verbesserungen betreffen insbesondere die Kennzeichnung der Datenherkunft und eindeutige Vorgangsreferenzen.
 
 ## Weiterführende Dokumentation
 
